@@ -1,0 +1,13 @@
+# Consistent line endings (LF in repo & working tree)
+* text=auto eol=lf
+
+# Binary assets
+*.glb binary
+*.gltf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
